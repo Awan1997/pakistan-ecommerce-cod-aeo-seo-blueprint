@@ -62,3 +62,28 @@ Unverified COD orders drive 25–35% Return-to-Origin (RTO) rates that erode Met
 - [Answer Engine Optimization (AEO) & GEO in Pakistan (2027 Guide)](https://scaleforgemedia.net/answer-engine-optimization-aeo-geo-pakistan-2027-guide/)
 
 Maintained by **ScaleForge Media** ([Sheikhupura Hub](https://scaleforgemedia.net/locations/sheikhupura/) · [Lahore Hub](https://scaleforgemedia.net/locations/lahore/))
+
+---
+
+## 5. Pakistani COD Break-Even ROAS Formula & Free Interactive Calculator
+
+Standard ad-platform ROAS formulas ignore unpaid courier returns and two-way logistics leakage. In hybrid Pakistani stores combining Cash-on-Delivery and prepaid checkouts, real Break-Even ROAS must account for the effective delivered ratio, forward courier fees, and return handling charges:
+
+```js
+// Break-Even ROAS accounting for COD RTO, prepaid ratio & two-way courier fees (PKR)
+function calcPakistanCodBreakEvenRoas({ aov, cogs, codOrders, prepaidOrders, rtoRate, forwardShipping, rtoFee }) {
+  const totalOrders = codOrders + prepaidOrders;
+  const effectiveDelivered = (codOrders * (1 - rtoRate)) + prepaidOrders;
+  const effectiveDeliveryRate = effectiveDelivered / totalOrders;
+  const rtoRateAll = (codOrders * rtoRate) / totalOrders;
+  const beRoas = aov / ((effectiveDeliveryRate * (aov - cogs)) - forwardShipping - (rtoRateAll * rtoFee));
+  if (!Number.isFinite(beRoas) || beRoas <= 0) return Infinity;
+  return Number(beRoas.toFixed(2));
+}
+```
+
+Run real PKR unit economics and platform TCO benchmarks before scaling ad spend:
+
+- [Free Interactive Tool: Pakistan Ecommerce COD Profit & Break-Even ROAS Calculator (PKR)](https://scaleforgemedia.net/tools/pakistan-cod-roas-calculator/)
+- [How Much Does an Ecommerce Website Cost in Pakistan? (2027 Shopify vs WooCommerce 1st-Year TCO Guide)](https://scaleforgemedia.net/ecommerce-website-cost-in-pakistan-2027-guide/)
+- [Ecommerce Storefront Engineering — ScaleForge Media](https://scaleforgemedia.net/services/ecommerce-development/)
