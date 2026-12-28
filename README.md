@@ -1,24 +1,6 @@
-
-
----
-
-## 6. Paid Media Channel Allocation (Meta Ads vs. Google Search) & Local Maps Verification
-
-- **Cross-border FX & FBR card tax modeling**: Pakistani ad accounts billed on local debit/credit cards lose budget to bank FX spreads and FBR withholding taxes (`bankTaxRate`); compute real ad-platform delivery with `netMediaSpend = grossBudget * (1 - bankTaxRate)` before forecasting CPC or lead ROI.
-- **Search intent vs. paid social discovery**: Route high-intent commercial queries (healthcare, B2B, legal, electronics) into Google Search & Shopping, while scaling D2C impulse and visual categories on Meta Ads backed by clean Conversions API deduplication.
-- **1-take continuous GBP Video Verification**: Capture an unedited single-take clip starting from the exterior street sign and nearby landmarks, walking inside, unlocking the entrance, and showing live business tools or registration proof to pass Google Business Profile verification cleanly.
-- **`LocalBusiness` JSON-LD `@graph` parity**: Match your exact Business Name, street address, `+92` phone number, hours, and `sameAs` / Maps links identically across your Google Business Profile and sitewide `@graph` schema.
-
-Explore our interactive PKR planning tool, 2027 channel benchmarks, and local search playbooks:
-
-- [Free Interactive Tool: Pakistan Meta Ads vs. Google Ads Budget, CPC & Lead ROI Calculator (PKR)](https://scaleforgemedia.net/tools/pakistan-ads-budget-calculator/)
-- [Facebook Ads vs. Google Ads in Pakistan (2027 CPC Costs, Bank Taxes & Industry Winner Matrix)](https://scaleforgemedia.net/facebook-ads-vs-google-ads-pakistan-2027-guide/)
-- [How to Rank Your Business on Google Maps in Pakistan (2027 GBP Video Verification & Local SEO Guide)](https://scaleforgemedia.net/how-to-rank-business-on-google-maps-pakistan-2027/)
-- [Google Search, Shopping & YouTube Ads Engineering — ScaleForge Media](https://scaleforgemedia.net/services/google-ads-management/)# Pakistan E-Commerce COD, AEO & Core Web Vitals Engineering Blueprint
+# Pakistan E-Commerce COD, AEO & Core Web Vitals Engineering Blueprint
 
 Production engineering checklist for high-converting Pakistani Shopify stores, sub-second custom WordPress architectures, and entity-first Answer Engine Optimization (AEO / GEO).
-
----
 
 ## 1. Unified JSON-LD `@graph` + `/llms.txt` for AEO & GEO
 
@@ -45,28 +27,22 @@ AI search engines (ChatGPT Search, Perplexity, Google AI Overviews) resolve bran
 
 Keep your `/llms.txt` concise: expose canonical service URLs, pricing/scope summaries, and primary technical guides in clean Markdown without HTML noise.
 
----
-
 ## 2. 90+ Mobile Core Web Vitals Checklist for Custom WordPress
 
 Page builders add heavy DOM depth and unused CSS/JS payloads that throttle 4G mobile devices across Pakistan. Use a lean custom theme stack:
 
 - **Preload the LCP hero image** in `<head>` with `fetchpriority="high"` and explicit `width`/`height` attributes to hold CLS near `0.00`.
 - **Serve next-gen WebP/AVIF assets** with responsive `srcset` breakpoints; avoid lazy-loading above-the-fold hero media.
-- **Eliminate render-blocking bloat**: dequeue unused WordPress block styles, emoji scripts, and third-party trackers; defer non-critical scripts and inline critical CSS (<14 KB).
+- **Eliminate render-blocking bloat**: dequeue unused WordPress block styles, emoji scripts, and third-party trackers; defer non-critical scripts and inline critical CSS (`<14 KB`).
 - **Deterministic heading anchors**: inject clean `id` slugs on `<h2>` tags server-side for sticky Table of Contents navigation and Google jump-to-section links.
-
----
 
 ## 3. Pakistani Shopify Cash-on-Delivery (COD) RTO Engineering
 
 Unverified COD orders drive 25–35% Return-to-Origin (RTO) rates that erode Meta Ads ROAS. Harden your checkout and dispatch pipeline:
 
 - **Automated WhatsApp order verification**: hold AWB generation until customers confirm via a 1-tap WhatsApp reply, tagging orders `cod-verified` vs `cod-unconfirmed`.
-- **Structured local address fields**: enforce separate inputs for **House / Flat No.**, **Street / Phase / Sector**, **Block / Mohalla**, and **Nearest Landmark** alongside normalized `+92 3XX` phone validation.
-- **Prepaid conversion incentives & smart courier routing**: offer instant 5–10% or free-shipping perks via **Safepay**, **PayFast**, or **XPay** while routing verified COD parcels through **PostEx**, **TCS**, and **Leopards** APIs based on city-level delivery SLA and historical RTO rates.
-
----
+- **Structured local address fields**: enforce separate inputs for `House / Flat No.`, `Street / Phase / Sector`, `Block / Mohalla`, and `Nearest Landmark` alongside normalized `+92 3XX` phone validation.
+- **Prepaid conversion incentives & smart courier routing**: offer instant 5–10% or free-shipping perks via `Safepay`, `PayFast`, or `XPay` while routing verified COD parcels through `PostEx`, `TCS`, and `Leopards` APIs based on city-level delivery SLA and historical RTO rates.
 
 ## 4. Production Reference & Deep-Dive Guides
 
@@ -79,13 +55,11 @@ Unverified COD orders drive 25–35% Return-to-Origin (RTO) rates that erode Met
 
 Maintained by **ScaleForge Media** ([Sheikhupura Hub](https://scaleforgemedia.net/locations/sheikhupura/) · [Lahore Hub](https://scaleforgemedia.net/locations/lahore/))
 
----
-
 ## 5. Pakistani COD Break-Even ROAS Formula & Free Interactive Calculator
 
 Standard ad-platform ROAS formulas ignore unpaid courier returns and two-way logistics leakage. In hybrid Pakistani stores combining Cash-on-Delivery and prepaid checkouts, real Break-Even ROAS must account for the effective delivered ratio, forward courier fees, and return handling charges:
 
-```js
+```javascript
 // Break-Even ROAS accounting for COD RTO, prepaid ratio & two-way courier fees (PKR)
 function calcPakistanCodBreakEvenRoas({ aov, cogs, codOrders, prepaidOrders, rtoRate, forwardShipping, rtoFee }) {
   const totalOrders = codOrders + prepaidOrders;
@@ -103,3 +77,17 @@ Run real PKR unit economics and platform TCO benchmarks before scaling ad spend:
 - [Free Interactive Tool: Pakistan Ecommerce COD Profit & Break-Even ROAS Calculator (PKR)](https://scaleforgemedia.net/tools/pakistan-cod-roas-calculator/)
 - [How Much Does an Ecommerce Website Cost in Pakistan? (2027 Shopify vs WooCommerce 1st-Year TCO Guide)](https://scaleforgemedia.net/ecommerce-website-cost-in-pakistan-2027-guide/)
 - [Ecommerce Storefront Engineering — ScaleForge Media](https://scaleforgemedia.net/services/ecommerce-development/)
+
+## 6. Paid Media Channel Allocation (Meta Ads vs. Google Search) & Local Maps Verification
+
+- **Cross-border FX & FBR card tax modeling**: Pakistani ad accounts billed on local debit/credit cards lose budget to bank FX spreads and FBR withholding taxes (`bankTaxRate`); compute real ad-platform delivery with `netMediaSpend = grossBudget * (1 - bankTaxRate)` before forecasting CPC or lead ROI.
+- **Search intent vs. paid social discovery**: Route high-intent commercial queries (healthcare, B2B, legal, electronics) into Google Search & Shopping, while scaling D2C impulse and visual categories on Meta Ads backed by clean Conversions API deduplication.
+- **1-take continuous GBP Video Verification**: Capture an unedited single-take clip starting from the exterior street sign and nearby landmarks, walking inside, unlocking the entrance, and showing live business tools or registration proof to pass Google Business Profile verification cleanly.
+- **LocalBusiness JSON-LD `@graph` parity**: Match your exact Business Name, street address, `+92` phone number, hours, and `sameAs` / Maps links identically across your Google Business Profile and sitewide `@graph` schema.
+
+Explore our interactive PKR planning tool, 2027 channel benchmarks, and local search playbooks:
+
+- [Free Interactive Tool: Pakistan Meta Ads vs. Google Ads Budget, CPC & Lead ROI Calculator (PKR)](https://scaleforgemedia.net/tools/pakistan-ads-budget-calculator/)
+- [Facebook Ads vs. Google Ads in Pakistan (2027 CPC Costs, Bank Taxes & Industry Winner Matrix)](https://scaleforgemedia.net/facebook-ads-vs-google-ads-pakistan-2027-guide/)
+- [How to Rank Your Business on Google Maps in Pakistan (2027 GBP Video Verification & Local SEO Guide)](https://scaleforgemedia.net/how-to-rank-business-on-google-maps-pakistan-2027/)
+- [Google Search, Shopping & YouTube Ads Engineering — ScaleForge Media](https://scaleforgemedia.net/services/google-ads-management/)
