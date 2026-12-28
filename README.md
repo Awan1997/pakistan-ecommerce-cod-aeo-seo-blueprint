@@ -1,4 +1,20 @@
-# Pakistan E-Commerce COD, AEO & Core Web Vitals Engineering Blueprint
+
+
+---
+
+## 6. Paid Media Channel Allocation (Meta Ads vs. Google Search) & Local Maps Verification
+
+- **Cross-border FX & FBR card tax modeling**: Pakistani ad accounts billed on local debit/credit cards lose budget to bank FX spreads and FBR withholding taxes (`bankTaxRate`); compute real ad-platform delivery with `netMediaSpend = grossBudget * (1 - bankTaxRate)` before forecasting CPC or lead ROI.
+- **Search intent vs. paid social discovery**: Route high-intent commercial queries (healthcare, B2B, legal, electronics) into Google Search & Shopping, while scaling D2C impulse and visual categories on Meta Ads backed by clean Conversions API deduplication.
+- **1-take continuous GBP Video Verification**: Capture an unedited single-take clip starting from the exterior street sign and nearby landmarks, walking inside, unlocking the entrance, and showing live business tools or registration proof to pass Google Business Profile verification cleanly.
+- **`LocalBusiness` JSON-LD `@graph` parity**: Match your exact Business Name, street address, `+92` phone number, hours, and `sameAs` / Maps links identically across your Google Business Profile and sitewide `@graph` schema.
+
+Explore our interactive PKR planning tool, 2027 channel benchmarks, and local search playbooks:
+
+- [Free Interactive Tool: Pakistan Meta Ads vs. Google Ads Budget, CPC & Lead ROI Calculator (PKR)](https://scaleforgemedia.net/tools/pakistan-ads-budget-calculator/)
+- [Facebook Ads vs. Google Ads in Pakistan (2027 CPC Costs, Bank Taxes & Industry Winner Matrix)](https://scaleforgemedia.net/facebook-ads-vs-google-ads-pakistan-2027-guide/)
+- [How to Rank Your Business on Google Maps in Pakistan (2027 GBP Video Verification & Local SEO Guide)](https://scaleforgemedia.net/how-to-rank-business-on-google-maps-pakistan-2027/)
+- [Google Search, Shopping & YouTube Ads Engineering — ScaleForge Media](https://scaleforgemedia.net/services/google-ads-management/)# Pakistan E-Commerce COD, AEO & Core Web Vitals Engineering Blueprint
 
 Production engineering checklist for high-converting Pakistani Shopify stores, sub-second custom WordPress architectures, and entity-first Answer Engine Optimization (AEO / GEO).
 
