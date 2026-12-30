@@ -91,3 +91,9 @@ Explore our interactive PKR planning tool, 2027 channel benchmarks, and local se
 - [Facebook Ads vs. Google Ads in Pakistan (2027 CPC Costs, Bank Taxes & Industry Winner Matrix)](https://scaleforgemedia.net/facebook-ads-vs-google-ads-pakistan-2027-guide/)
 - [How to Rank Your Business on Google Maps in Pakistan (2027 GBP Video Verification & Local SEO Guide)](https://scaleforgemedia.net/how-to-rank-business-on-google-maps-pakistan-2027/)
 - [Google Search, Shopping & YouTube Ads Engineering — ScaleForge Media](https://scaleforgemedia.net/services/google-ads-management/)
+
+## 7. Pakistani Shopify Payment Gateways & Courier API Stack (2027)
+
+Pair prepaid card/wallet checkout (`Safepay`, `PayFast`, `XPay`) with automated COD fulfillment webhooks (`PostEx`, `TCS`, `Leopards`) to cut unverified COD returns and reconcile settlement payouts automatically:
+
+- [Shopify Payment Gateways & Courier Integration in Pakistan (2027 Setup Guide: Safepay, PayFast, PostEx, TCS & Leopards)](https://scaleforgemedia.net/shopify-payment-gateways-courier-integration-pakistan-2027/)
