@@ -97,3 +97,10 @@ Explore our interactive PKR planning tool, 2027 channel benchmarks, and local se
 Pair prepaid card/wallet checkout (`Safepay`, `PayFast`, `XPay`) with automated COD fulfillment webhooks (`PostEx`, `TCS`, `Leopards`) to cut unverified COD returns and reconcile settlement payouts automatically:
 
 - [Shopify Payment Gateways & Courier Integration in Pakistan (2027 Setup Guide: Safepay, PayFast, PostEx, TCS & Leopards)](https://scaleforgemedia.net/shopify-payment-gateways-courier-integration-pakistan-2027/)
+
+## 8. Shopify vs. WordPress (WooCommerce) 12-Month PKR Cost & Concurrency Decision Matrix
+
+Model USD subscription FX markups, Shopify's 1%–2% third-party gateway surcharge, and LiteSpeed NVMe + Redis concurrency before choosing your Pakistani ecommerce stack:
+
+- [Interactive Tool #03: Pakistan Shopify vs. WordPress Cost & Fee Calculator (PKR)](https://scaleforgemedia.net/tools/shopify-vs-wordpress-cost-calculator/)
+- [Shopify vs. WordPress (WooCommerce) in Pakistan (2027 Complete Cost, 4G Speed & COD Comparison)](https://scaleforgemedia.net/shopify-vs-wordpress-pakistan-2027-comparison/)
