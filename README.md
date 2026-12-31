@@ -146,3 +146,10 @@ Weighted 100-point engineering checklist covering unified JSON-LD `@graph`, veri
 - [Interactive Tool #08: Pakistan Mobile App (Flutter), Custom Software & AI Agent Cost Calculator (PKR)](https://scaleforgemedia.net/tools/pakistan-mobile-app-software-cost-calculator/)
 - [Mobile App, Custom Software & AI Agent Development Cost in Pakistan (2027 Guide)](https://scaleforgemedia.net/mobile-app-custom-software-development-cost-pakistan-2027/)
 - [ScaleForge Media Mobile App & Software Engineering Services](https://scaleforgemedia.net/services/mobile-app-development/)
+
+## 14. Technical SEO vs. Content SEO Prioritization Diagnostic & 23 → 103 Indexed Pages Playbook
+
+- **4-Stage Crawl & Content Allocation:** Lock in sub-2.0s Core Web Vitals, `<= 2`-click internal link depth, `BreadcrumbList` + `@graph` schema, and `/llms.txt` before scaling city/industry silos—shifting from a **70/30** Technical-first split in Days 1–14 to **15/85** Content & Authority once crawl health crosses 90+:
+- [Interactive Tool #09: Website SEO Audit & Technical vs. Content Prioritization Diagnostic](https://scaleforgemedia.net/tools/pakistan-website-seo-audit-checklist/)
+- [Technical SEO vs. Content SEO (2027 4-Stage Budget Allocation Matrix)](https://scaleforgemedia.net/technical-seo-vs-content-seo/)
+- [How to Rank a Website on Google in Pakistan (2027 Step-by-Step SEO Roadmap)](https://scaleforgemedia.net/how-to-rank-website-on-google-pakistan-2027/)
