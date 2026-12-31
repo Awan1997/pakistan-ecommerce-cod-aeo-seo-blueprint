@@ -120,3 +120,12 @@ Weighted 100-point engineering checklist covering unified JSON-LD `@graph`, veri
 
 - [Interactive Tool #05: Free AI Search (ChatGPT & Gemini) AEO & GEO Readiness Scorecard](https://scaleforgemedia.net/tools/ai-search-aeo-geo-readiness-checker/)
 - [How to Get Your Business Recommended by ChatGPT, Gemini & Google AI Overviews in Pakistan (2027 Playbook)](https://scaleforgemedia.net/how-to-get-business-recommended-by-chatgpt-gemini-pakistan-2027/)
+
+
+
+
+## 11. Scaling Pakistani Shopify Brands From 0 to 100+ Daily Orders (Meta Andromeda Architecture & PKR Planner)
+
+- **3-Campaign Meta Ads Architecture:** Allocate **30% ABO Creative Testing** (3–5 fresh Reels hooks weekly), **50% CBO Winning Post IDs** (preserving Urdu/Roman Urdu social proof), and **20% Objection-Crushing Retargeting** while sizing daily budgets around post-RTO delivered unit economics and 2-pack/3-pack bundle AOV above PKR 3,500+.
+- [Interactive Tool #06: Pakistan 0 → 100+ Daily Orders Shopify & Meta Ads Scaling Planner (PKR)](https://scaleforgemedia.net/tools/pakistan-shopify-meta-ads-scaling-planner/)
+- [Meta Ads Strategy for Pakistani Ecommerce Brands (2027 Full-Funnel Playbook)](https://scaleforgemedia.net/meta-ads-strategy-pakistani-ecommerce-brands-2027/)
