@@ -113,3 +113,10 @@ Regional retail brands and industrial export manufacturers along the Sheikhupura
 - [Interactive Tool #04: Sheikhupura Website, Shopify, Meta Ads & Course Cost Estimator (PKR)](https://scaleforgemedia.net/tools/sheikhupura-website-marketing-cost-estimator/)
 - [Digital Marketing Agency, Meta Ads, SEO & Practical AI Courses in Sheikhupura (2027 Local Guide)](https://scaleforgemedia.net/digital-marketing-meta-ads-ai-courses-sheikhupura-2027/)
 - [Practical AI Agents, Claude, Gemini, Shopify & Meta Ads Courses](https://scaleforgemedia.net/courses/)
+
+## 10. AI Search (ChatGPT, Gemini & Google AI Overviews) 8-Signal AEO & GEO Readiness Scorecard
+
+Weighted 100-point engineering checklist covering unified JSON-LD `@graph`, verified GBP + reviews, `/llms.txt`, 45–65 word answer blocks, `<2.5s` SSR LCP, `sameAs` citations, pricing tables/calculators, and `FAQPage` schema:
+
+- [Interactive Tool #05: Free AI Search (ChatGPT & Gemini) AEO & GEO Readiness Scorecard](https://scaleforgemedia.net/tools/ai-search-aeo-geo-readiness-checker/)
+- [How to Get Your Business Recommended by ChatGPT, Gemini & Google AI Overviews in Pakistan (2027 Playbook)](https://scaleforgemedia.net/how-to-get-business-recommended-by-chatgpt-gemini-pakistan-2027/)
