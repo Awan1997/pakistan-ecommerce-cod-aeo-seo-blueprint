@@ -153,3 +153,14 @@ Weighted 100-point engineering checklist covering unified JSON-LD `@graph`, veri
 - [Interactive Tool #09: Website SEO Audit & Technical vs. Content Prioritization Diagnostic](https://scaleforgemedia.net/tools/pakistan-website-seo-audit-checklist/)
 - [Technical SEO vs. Content SEO (2027 4-Stage Budget Allocation Matrix)](https://scaleforgemedia.net/technical-seo-vs-content-seo/)
 - [How to Rank a Website on Google in Pakistan (2027 Step-by-Step SEO Roadmap)](https://scaleforgemedia.net/how-to-rank-website-on-google-pakistan-2027/)
+
+## 15. 2027 Social Media Marketing, 3-Second Reels Hook Engineering & Ad Creative Velocity (PKR Benchmarks)
+
+Under Meta's Andromeda retrieval engine, ad creative hooks function directly as audience targeting—replacing static Canva greeting posts and narrow interest stacking:
+
+- **Modular `3 Hooks x 1 Body` Testing Formula:** Shoot three distinct `0:00–0:03` pattern-interrupt openings (Urdu/English pain point, price-value anchor, or before/after visual) paired with one `0:03–0:18` product demonstration and one `0:18–0:25` Cash-on-Delivery / WhatsApp CTA to generate 3 testable creatives per shoot.
+- **Weekly Creative Scorecard:** Target **30%+ 3-Second Thumbstop Rate**, **14%+ 15-Second Hold Rate** (12%–18%+ benchmark), **1.5%+ Outbound CTR**, and post-RTO delivered CPA or qualified WhatsApp lead cost.
+- **2027 PKR Creative Velocity Tiers:** Starter Local (`PKR 35k–55k/mo`, 4–6 Reels), Growth Reels Engine (`PKR 70k–105k/mo`, 10–15 modular hook variations), and Full-Scale D2C Studio (`PKR 125k–185k+/mo`, 20+ creatives + CAPI + post-RTO cohort pruning).
+
+- [Pakistan Social Media Marketing, Reels Hook & Ad Creative Planner (PKR)](https://scaleforgemedia.net/tools/pakistan-social-media-ad-creative-budget-planner/)
+- [Social Media Marketing, Instagram Reels & Ad Creative Cost in Pakistan (2027 Guide)](https://scaleforgemedia.net/social-media-marketing-reels-ad-creative-cost-pakistan-2027/)
