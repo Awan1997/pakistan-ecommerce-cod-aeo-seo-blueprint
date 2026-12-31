@@ -139,3 +139,10 @@ Weighted 100-point engineering checklist covering unified JSON-LD `@graph`, veri
 - [Interactive Tool #07: Pakistan SEO ROI, Organic Traffic & Paid-Ads Savings Calculator (PKR)](https://scaleforgemedia.net/tools/pakistan-seo-roi-traffic-calculator/)
 - [Shopify & Ecommerce Development in Lahore, Sheikhupura & Punjab (2027 Guide)](https://scaleforgemedia.net/shopify-development-company-lahore-sheikhupura-punjab-2027/)
 - [Punjab Industrial & Ecommerce Hub (Sheikhupura, Lahore, Sialkot, Faisalabad & Gujranwala)](https://scaleforgemedia.net/locations/punjab/)
+
+## 13. Cross-Platform Flutter Apps, Factory POS/ERP Portals & Grounded AI Agents Scoping (2027 PKR)
+
+- **Flutter + Grounded AI Scoping:** Build cross-platform Android + iOS releases from a unified codebase with native `Safepay`/`PayFast`/`PostEx` integrations, custom factory POS/ERP dashboards, and RAG-grounded Claude/Gemini workflows while maintaining 100% client Git and app-store ownership:
+- [Interactive Tool #08: Pakistan Mobile App (Flutter), Custom Software & AI Agent Cost Calculator (PKR)](https://scaleforgemedia.net/tools/pakistan-mobile-app-software-cost-calculator/)
+- [Mobile App, Custom Software & AI Agent Development Cost in Pakistan (2027 Guide)](https://scaleforgemedia.net/mobile-app-custom-software-development-cost-pakistan-2027/)
+- [ScaleForge Media Mobile App & Software Engineering Services](https://scaleforgemedia.net/services/mobile-app-development/)
